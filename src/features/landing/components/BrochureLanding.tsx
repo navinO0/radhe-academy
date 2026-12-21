@@ -171,9 +171,6 @@ export function BrochureLanding() {
               Founder&apos;s Batch Admissions Open Now
             </span>
             <span className="hidden md:inline text-[#D4AF37]">|</span>
-            <span className="bg-[#FAF5E8]/20 px-2.5 py-0.5 rounded-md text-[#E6C875] font-bold border border-[#D4AF37]/40 text-[11px] sm:text-xs">
-              Special 40% OFF
-            </span>
             <span className="hidden sm:inline text-rose-200 text-xs">Limited Seats Available</span>
           </div>
 
@@ -320,7 +317,7 @@ export function BrochureLanding() {
 
           {/* Subtitle */}
           <p className="mt-5 text-base sm:text-lg text-[#5C3842] max-w-3xl mx-auto leading-relaxed">
-            Hands-on studio training in boutique blouse stitching, garment construction, pattern drafting, and artisan fabric painting in Hyderabad. Admissions open for Founder&apos;s Batch with 40% discount and individual sewing workstations.
+            Hands-on studio training in boutique blouse stitching, garment construction, pattern drafting, and artisan fabric painting in Hyderabad. Admissions open for Founder&apos;s Batch with individual sewing workstations.
           </p>
 
           {/* Action CTAs - 2 Focused, Authoritative Buttons */}
@@ -354,10 +351,6 @@ export function BrochureLanding() {
 
           {/* Authentic Trust Strip */}
           <div className="mt-10 pt-6 border-t border-[#E8D3C0]/70 flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-xs text-[#6A4E56] font-medium">
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-[#6B1127]" />
-              <span>40% Founder&apos;s Batch Discount</span>
-            </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="h-4 w-4 text-[#6B1127]" />
               <span>100% Practical Studio Training</span>
@@ -584,26 +577,14 @@ export function BrochureLanding() {
                         {/* Price box with Soft Blush Styling */}
                         <div className="p-3.5 rounded-xl bg-[#FCF6F4] border border-[#EFE2DB] space-y-1.5">
                           <div className="flex items-baseline justify-between">
-                            <span className="text-xs text-[#8C7A80]">Regular Fee:</span>
-                            <span className="text-xs line-through text-slate-400 font-mono">
-                              {formatCurrency(program.regularFee.toString())}
-                            </span>
-                          </div>
-                          <div className="flex items-baseline justify-between">
                             <div>
                               <span className="text-xs font-bold text-[#6B1127] block">
-                                Founder&apos;s Batch:
-                              </span>
-                              <span className="text-[10px] text-emerald-700 font-bold">
-                                Flat 40% OFF Special
+                                Fee:
                               </span>
                             </div>
                             <div className="text-right">
                               <span className="text-xl font-extrabold text-[#6B1127] font-mono block">
-                                {formatCurrency(program.foundersFee.toString())}
-                              </span>
-                              <span className="text-[10px] text-emerald-700 font-bold block">
-                                You Save {formatCurrency(program.savings.toString())}
+                                {formatCurrency(program.regularFee.toString())}
                               </span>
                             </div>
                           </div>
@@ -652,11 +633,7 @@ export function BrochureLanding() {
                         <tr>
                           <th className="py-3.5 px-4 font-bold">PROGRAM</th>
                           <th className="py-3.5 px-4 font-bold">DURATION</th>
-                          <th className="py-3.5 px-4 font-bold">REGULAR FEE</th>
-                          <th className="py-3.5 px-4 font-bold text-[#E6C875]">
-                            FOUNDER&apos;S BATCH FEE (40% OFF)
-                          </th>
-                          <th className="py-3.5 px-4 font-bold text-emerald-300">SAVINGS</th>
+                          <th className="py-3.5 px-4 font-bold">FEE</th>
                           <th className="py-3.5 px-4 font-bold text-right">QUICK ENROLL</th>
                         </tr>
                       </thead>
@@ -684,14 +661,8 @@ export function BrochureLanding() {
                               </div>
                             </td>
                             <td className="py-3.5 px-4 text-[#5A3840] font-medium">{program.duration}</td>
-                            <td className="py-3.5 px-4 line-through text-slate-400 font-mono">
-                              {formatCurrency(program.regularFee.toString())}
-                            </td>
                             <td className="py-3.5 px-4 font-extrabold text-[#6B1127] font-mono text-base">
-                              {formatCurrency(program.foundersFee.toString())}
-                            </td>
-                            <td className="py-3.5 px-4 font-bold text-emerald-700 font-mono">
-                              Save {formatCurrency(program.savings.toString())}
+                              {formatCurrency(program.regularFee.toString())}
                             </td>
                             <td className="py-3.5 px-4 text-right">
                               <Button
@@ -805,18 +776,12 @@ export function BrochureLanding() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-3 right-3 text-white">
-                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#D4AF37] text-[#120206]">
-                      Founder&apos;s Batch: 40% OFF
-                    </span>
                     <p className="text-sm font-bold mt-1 font-serif">Basic (1M) &amp; Advanced (3M)</p>
                   </div>
                 </div>
 
                 <div className="flex items-center justify-between text-xs text-[#6A4E56] pt-1">
-                  <span>Regular: ₹25,000 / ₹75,000</span>
-                  <span className="text-[#6B1127] font-bold font-mono">
-                    Founder Fee: ₹15,000 / ₹45,000
-                  </span>
+                  <span>Fee: ₹25,000 / ₹75,000</span>
                 </div>
               </div>
             </div>
@@ -874,7 +839,7 @@ export function BrochureLanding() {
               Transparent Fee Schedules Across All Tracks
             </h2>
             <p className="text-sm text-[#6A4E56] mt-1">
-              Compare durations, regular fees, and founder discount rates across all 13 accredited programs.
+              Compare durations and fees across all 13 accredited programs.
             </p>
           </div>
 
@@ -905,9 +870,7 @@ export function BrochureLanding() {
                         <tr>
                           <th className="py-3 px-4 font-bold">PROGRAM</th>
                           <th className="py-3 px-4 font-bold">DURATION</th>
-                          <th className="py-3 px-4 font-bold">REGULAR FEE</th>
-                          <th className="py-3 px-4 font-bold text-[#E6C875]">FOUNDER&apos;S FEE (40% OFF)</th>
-                          <th className="py-3 px-4 font-bold text-emerald-300">SAVINGS</th>
+                          <th className="py-3 px-4 font-bold">FEE</th>
                           <th className="py-3 px-4 font-bold text-right">ACTION</th>
                         </tr>
                       </thead>
@@ -921,14 +884,8 @@ export function BrochureLanding() {
                           >
                             <td className="py-3 px-4 font-bold text-[#2D0612]">{p.name}</td>
                             <td className="py-3 px-4 text-[#5A3840] font-medium">{p.duration}</td>
-                            <td className="py-3 px-4 line-through text-slate-400 font-mono">
-                              {formatCurrency(p.regularFee.toString())}
-                            </td>
                             <td className="py-3 px-4 font-extrabold text-[#6B1127] font-mono text-base">
-                              {formatCurrency(p.foundersFee.toString())}
-                            </td>
-                            <td className="py-3 px-4 font-bold text-emerald-700 font-mono">
-                              Save {formatCurrency(p.savings.toString())}
+                              {formatCurrency(p.regularFee.toString())}
                             </td>
                             <td className="py-3 px-4 text-right">
                               <Button
@@ -1004,7 +961,7 @@ export function BrochureLanding() {
                       </div>
                       {cat.programs.map((p) => (
                         <SelectItem key={p.id} value={p.name} className="text-xs hover:bg-[#FCEEEF]">
-                          {p.name} ({p.duration} | {formatCurrency(p.foundersFee.toString())})
+                          {p.name} ({p.duration} | {formatCurrency(p.regularFee.toString())})
                         </SelectItem>
                       ))}
                     </div>

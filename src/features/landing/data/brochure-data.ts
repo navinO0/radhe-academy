@@ -5,8 +5,6 @@ export interface ProgramItem {
   name: string;
   duration: string;
   regularFee: number;
-  foundersFee: number;
-  savings: number;
   description: string;
   highlights: string[];
   popular?: boolean;
@@ -55,8 +53,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Personalized Learning",
         duration: "1 Month",
         regularFee: 25000,
-        foundersFee: 15000,
-        savings: 10000,
         description: "One-on-one tailored curriculum customized to your individual tailoring goals and pace.",
         highlights: [
           "Custom syllabus adapted to your skill level",
@@ -70,8 +66,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Foundation Stitching",
         duration: "2 Months",
         regularFee: 50000,
-        foundersFee: 30000,
-        savings: 20000,
         description: "Essential tailoring fundamentals, accurate body measurements, drafting, and finishing.",
         highlights: [
           "Industrial sewing machine mastery",
@@ -85,8 +79,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Professional Stitching",
         duration: "3 Months",
         regularFee: 75000,
-        foundersFee: 45000,
-        savings: 30000,
         popular: true,
         description: "Comprehensive precision stitching covering designer blouses, princess cuts, and ethnic wear.",
         highlights: [
@@ -101,8 +93,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Advanced Boutique",
         duration: "4 Months",
         regularFee: 100000,
-        foundersFee: 60000,
-        savings: 40000,
         description: "Advanced cuts, western silhouettes, bridal trousseau tailoring, and client alteration protocols.",
         highlights: [
           "Bridal lehenga choli & can-can attachment",
@@ -116,8 +106,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Designer Course",
         duration: "5 Months",
         regularFee: 125000,
-        foundersFee: 75000,
-        savings: 50000,
         description: "High-end bridal couture, indo-western drape design, drafting, and custom embellishments.",
         highlights: [
           "Couture bridal blouses with deep neckline cuts",
@@ -131,8 +119,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Master Boutique Course",
         duration: "6 Months",
         regularFee: 150000,
-        foundersFee: 90000,
-        savings: 60000,
         bestValue: true,
         description: "Complete boutique entrepreneurship: master stitching, studio setup, fabric sourcing, and scaling.",
         highlights: [
@@ -148,8 +134,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Machine Embroidery & Maggam Essentials",
         duration: "1 Month",
         regularFee: 20000,
-        foundersFee: 12000,
-        savings: 8000,
         description: "Intensive training in machine embroidery, aari/maggam work, zardosi, and bridal motifs.",
         highlights: [
           "Aari needle handling & thread tension",
@@ -185,8 +169,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Basic Fashion Designing",
         duration: "1 Month",
         regularFee: 30000,
-        foundersFee: 18000,
-        savings: 12000,
         description: "Foundational fashion design course covering core concepts, garment aesthetics, and design principles.",
         highlights: [
           "Elements & principles of fashion design",
@@ -200,8 +182,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Fashion Designing",
         duration: "3 Months",
         regularFee: 90000,
-        foundersFee: 54000,
-        savings: 36000,
         popular: true,
         description: "Comprehensive 3-month program with practical design techniques, draping, and portfolio development.",
         highlights: [
@@ -216,8 +196,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Advanced Fashion Designing",
         duration: "6 Months",
         regularFee: 180000,
-        foundersFee: 108000,
-        savings: 72000,
         description: "In-depth fashion designing with advanced couture styling, pattern grading, and industry portfolio.",
         highlights: [
           "Couture garment construction & boning techniques",
@@ -231,8 +209,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Professional Fashion Designing (Complete Course)",
         duration: "1 Year",
         regularFee: 300000,
-        foundersFee: 180000,
-        savings: 120000,
         bestValue: true,
         description: "Full 1-year master diploma covering end-to-end couture, runway collection, and boutique business launch.",
         highlights: [
@@ -283,8 +259,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Basic Fabric Painting",
         duration: "1 Month",
         regularFee: 25000,
-        foundersFee: 15000,
-        savings: 10000,
         description: "Foundational fabric painting course covering brush control, color blending, floral motifs, and dupattas.",
         highlights: [
           "Color mixing, brush strokes & medium selection",
@@ -298,8 +272,6 @@ export const BROCHURE_CATEGORIES: BrochureCategory[] = [
         name: "Advanced Fabric Painting",
         duration: "3 Months",
         regularFee: 75000,
-        foundersFee: 45000,
-        savings: 30000,
         bestValue: true,
         popular: true,
         description: "Master Kalamkari, Pichwai, Madhubani, 3D texture & metallic painting for bridal sarees and designer collections.",

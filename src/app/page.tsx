@@ -10,7 +10,7 @@ export const revalidate = 86400; // Cache on CDN for 24h with stale-while-revali
 export const metadata: Metadata = {
   title: "Radhe Vastraz Academy | Boutique, Fashion Designing & Fabric Painting Courses",
   description:
-    "Join Radhe Vastraz Academy in Hyderabad. Certified vocational courses in Boutique Management, Stitching, Fashion Designing, and Artisan Fabric Painting. Founder's Batch 40% OFF!",
+    "Join Radhe Vastraz Academy in Hyderabad. Certified vocational courses in Boutique Management, Stitching, Fashion Designing, and Artisan Fabric Painting.",
   keywords: [
     "Radhe Vastraz Academy",
     "Boutique Management Course Hyderabad",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Radhe Vastraz Academy | Turn Your Passion for Fashion into a Career",
     description:
-      "Explore 13 certified courses across Boutique Tailoring, Fashion Designing, and Artisan Fabric Painting with 40% Founder's Batch discount.",
+      "Explore 13 certified courses across Boutique Tailoring, Fashion Designing, and Artisan Fabric Painting.",
     url: "https://academy.radhevastraz.in",
     siteName: "Radhe Vastraz Academy",
     images: [

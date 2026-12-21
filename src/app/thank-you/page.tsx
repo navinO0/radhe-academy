@@ -57,7 +57,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
     inquiry: {
       title: "Course Inquiry Received!",
       subtitle:
-        "Our academic counselor will get in touch with you shortly to explain the curriculum, flexible batch timings, and the 40% Founder's Batch discount.",
+        "Our academic counselor will get in touch with you shortly to explain the curriculum and flexible batch timings.",
       badge: "Course Inquiry & Consultation",
     },
     general: {
@@ -216,9 +216,6 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
               Ref ID: <span className="font-bold text-[#6B1127]">{ref}</span>
             </div>
           )}
-          <div className="px-3.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-xs font-medium text-emerald-800">
-            Founder&apos;s Batch: 40% Discount Applied
-          </div>
         </div>
 
         {/* What Happens Next Roadmap Card */}
