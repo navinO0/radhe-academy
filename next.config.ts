@@ -7,6 +7,7 @@ const CSP_HEADER = `
   img-src 'self' data: blob: https://*.amazonaws.com https://*.r2.cloudflarestorage.com https://*.storageapi.dev https://t3.storageapi.dev https://res.cloudinary.com;
   font-src 'self' data:;
   connect-src 'self' https://*.amazonaws.com https://*.r2.cloudflarestorage.com https://*.storageapi.dev https://t3.storageapi.dev https://res.cloudinary.com https://api.cloudinary.com;
+  frame-src 'self' https://www.google.com;
   frame-ancestors 'none';
   object-src 'none';
   base-uri 'self';

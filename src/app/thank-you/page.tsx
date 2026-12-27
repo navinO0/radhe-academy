@@ -1,3 +1,4 @@
+import { academyAddress, academyLandmark } from "@/lib/academy-location";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -94,7 +95,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
               className="hover:text-white transition-colors flex items-center gap-1"
             >
               <Phone className="h-3 w-3 text-[#D4AF37]" />
-              <span>Admissions: +91 9063643342 (Divya)</span>
+              <span>Admissions: +91 9063643342</span>
             </a>
             <span className="hidden md:inline text-rose-300/40">|</span>
             <Link
@@ -139,7 +140,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
 
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <a
-              href="https://wa.me/919063643342?text=Hello%20Divya%2C%20I%20have%20submitted%20my%20inquiry%20on%20the%20website%20and%20would%20like%20to%20know%20more%20details."
+              href="https://wa.me/919063643342?text=Hello%2C%20I%20have%20submitted%20my%20inquiry%20on%20the%20website%20and%20would%20like%20to%20know%20more%20details."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex"
@@ -242,7 +243,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
                 </h3>
               </div>
               <p className="text-xs text-[#6A4E56] leading-relaxed pt-1">
-                Our academic coordinator, <strong>Divya</strong>, will review your details and reach out via phone or WhatsApp within <strong>24 business hours</strong> to discuss your schedule and syllabus requirements.
+                Our academic coordinator will review your details and reach out via phone or WhatsApp within <strong>24 business hours</strong> to discuss your schedule and syllabus requirements.
               </p>
             </div>
 
@@ -311,7 +312,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
           </Link>
 
           <a
-            href="https://wa.me/919063643342?text=Hello%20Divya%2C%20I%20have%20submitted%20my%20inquiry%20and%20would%20like%20to%20book%20a%20studio%20visit."
+            href="https://wa.me/919063643342?text=Hello%2C%20I%20have%20submitted%20my%20inquiry%20and%20would%20like%20to%20book%20a%20studio%20visit."
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto"
@@ -341,13 +342,13 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
           <div className="flex items-center justify-center sm:justify-start gap-2">
             <MapPin className="h-4 w-4 text-[#D4AF37] shrink-0" />
             <span className="text-left">
-              Jal Vayu Vihar, Kukatpally, Hyderabad (500085)
+              {academyAddress}. {academyLandmark}
             </span>
           </div>
 
           <div className="flex items-center justify-center gap-2">
             <Phone className="h-4 w-4 text-[#D4AF37] shrink-0" />
-            <span>Admissions Helpline: +91 9063643342 (Divya)</span>
+            <span>Admissions Helpline: +91 9063643342</span>
           </div>
 
           <div className="flex items-center justify-center sm:justify-end gap-2">
@@ -375,7 +376,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouProps) {
                 Radhe Vastraz Boutique &amp; Fashion Academy
               </p>
               <p className="text-[#C8B8A6]">
-                Shop No. 1, Jal Vayu Vihar, Kukatpally, Hyderabad (500085) • Divya: +91 9063643342
+                {academyAddress}. {academyLandmark} • Admissions: +91 9063643342
               </p>
               <p className="text-slate-400 mt-0.5">
                 © {new Date().getFullYear()} Radhe Vastraz Academy. All rights reserved. • radhevastraz@gmail.com

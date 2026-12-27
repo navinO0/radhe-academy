@@ -126,7 +126,7 @@ experimental: {
 
 - **File**: [`src/app/thank-you/page.tsx`](./src/app/thank-you/page.tsx)
 - **Palette**: Harmonized with the landing page blush & warm cream luxury gradient (`from-[#FFF5F2] via-[#FCF5F2] to-[#FAF0ED]`).
-- **Onboarding Roadmap**: 3-step structured guidance (Counselor Verification within 24h by Divya, Kukatpally studio walkthrough, and drafting toolkit handover).
+- **Onboarding Roadmap**: 3-step structured guidance (Counselor Verification within 24h, Kukatpally studio walkthrough, and drafting toolkit handover).
 - **Direct Support**: Quick WhatsApp integration (`+91 9063643342`), studio working hours (Mon–Sat, 10 AM – 7 PM IST), and portal access.
 
 ---

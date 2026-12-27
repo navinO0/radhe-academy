@@ -159,7 +159,7 @@ export async function executeFullSeed() {
           name: targetOrgName,
           phone: "+91 9063643342",
           email: "radhevastraz@gmail.com",
-          address: "Shop No. 1, Jal Vayu Vihar, Kukatpally, backside of community office building, Hyderabad, Telangana, India (500085)",
+          address: "2-23-136, SY-148, Sathavahana Nagar, Kukatpally, Hyderabad, Telangana 500085. Landmark: Kalamandir Ln, opposite Shivalayam",
         },
       })
     : await prisma.organization.create({
@@ -170,7 +170,7 @@ export async function executeFullSeed() {
           slug: "radhe-vastraz-academy",
           phone: "+91 9063643342",
           email: "radhevastraz@gmail.com",
-          address: "Shop No. 1, Jal Vayu Vihar, Kukatpally, backside of community office building, Hyderabad, Telangana, India (500085)",
+          address: "2-23-136, SY-148, Sathavahana Nagar, Kukatpally, Hyderabad, Telangana 500085. Landmark: Kalamandir Ln, opposite Shivalayam",
           timezone: "Asia/Kolkata",
           currency: "INR",
           isActive: true,

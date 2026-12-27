@@ -1,5 +1,6 @@
 "use client";
 
+import { academyAddress, academyLandmark, academyMapEmbedUrl, academyMapUrl } from "@/lib/academy-location";
 import { useState, useMemo } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -1064,12 +1065,19 @@ export function BrochureLanding() {
             <div className="space-y-2 text-xs sm:text-sm text-[#5C3842] leading-relaxed">
               <p className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 text-[#6B1127] shrink-0 mt-0.5" />
-                <span>Shop No. 1, Jal Vayu Vihar, Kukatpally, backside of community office building, Hyderabad, Telangana, India (500085).</span>
+                <span>
+                  {academyAddress}<br />
+                  {academyLandmark}<br />
+                  <a href={academyMapUrl} target="_blank" rel="noopener noreferrer"
+                    className="inline-block mt-2 font-bold text-[#6B1127] underline underline-offset-4">
+                    Open in Google Maps
+                  </a>
+                </span>
               </p>
               <div className="flex flex-wrap items-center gap-x-6 gap-y-1.5 text-xs pt-1">
                 <span className="flex items-center gap-1.5 font-bold text-[#2D0612]">
                   <PhoneCall className="h-3.5 w-3.5 text-[#6B1127]" />
-                  <span>+91 9063643342 (Contact: Divya)</span>
+                  <span>+91 9063643342</span>
                 </span>
                 <a href="mailto:radhevastraz@gmail.com" className="flex items-center gap-1.5 text-[#5C3842] hover:text-[#6B1127]">
                   <Mail className="h-3.5 w-3.5 text-[#6B1127]" />
@@ -1094,7 +1102,7 @@ export function BrochureLanding() {
             </a>
 
             <a
-              href="https://wa.me/919063643342?text=Hello%20Divya%2C%20I%20am%20interested%20in%20visiting%20the%20Radhe%20Vastraz%20Academy%20at%20Kukatpally."
+              href="https://wa.me/919063643342?text=Hello%2C%20I%20am%20interested%20in%20visiting%20the%20Radhe%20Vastraz%20Academy%20at%20Kukatpally."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -1103,12 +1111,23 @@ export function BrochureLanding() {
                 className="bg-[#128C7E] hover:bg-[#0C6E63] text-white gap-2 rounded-lg h-12 px-6 font-bold shadow-md"
               >
                 <MessageCircle className="h-4 w-4 text-white" />
-                <span>WhatsApp Divya</span>
+                <span>WhatsApp Admissions</span>
               </Button>
             </a>
           </div>
         </div>
       </section>
+
+      <div className="w-full rounded-2xl border border-[#B88B43] bg-[#6B1127] p-1 shadow-[0_4px_16px_rgba(45,6,18,0.16)]">
+        <iframe
+          title="Radhe Vastraz Academy location in Kukatpally"
+          src={academyMapEmbedUrl}
+          className="block w-full h-80 sm:h-[420px] rounded-xl border-2 border-[#E6C875]"
+          loading="lazy"
+          allowFullScreen
+          referrerPolicy="no-referrer-when-downgrade"
+        />
+      </div>
 
       {/* 10. Footer - Full Width Grounded Contrast */}
       <footer className="border-t border-[#3D0A16] bg-[#24040E] py-10 text-xs text-[#E0D2C0] w-full px-4 sm:px-8 lg:px-12 2xl:px-16">
@@ -1125,7 +1144,7 @@ export function BrochureLanding() {
             </div>
             <div className="space-y-1">
               <p className="font-bold text-white text-sm font-serif">Radhe Vastraz Boutique &amp; Fashion Academy</p>
-              <p className="text-[#C8B8A6]">Shop No. 1, Jal Vayu Vihar, Kukatpally, Hyderabad (500085) • Divya: +91 9063643342</p>
+              <p className="text-[#C8B8A6]">{academyAddress}. {academyLandmark} • Admissions: +91 9063643342</p>
               <p className="text-slate-400 mt-1">© {new Date().getFullYear()} Radhe Vastraz Academy. All rights reserved. • radhevastraz@gmail.com</p>
             </div>
           </div>

@@ -1,3 +1,4 @@
+import { academyAddress, academyLandmark } from "@/lib/academy-location";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -54,7 +55,7 @@ export default function PrivacyPolicyPage() {
             Terms &amp; Conditions
           </Link>
           <a
-            href="https://wa.me/919063643342?text=Hello%20Divya%2C%20I%20have%20an%20inquiry%20regarding%20the%20Academy%20Privacy%20Policy."
+            href="https://wa.me/919063643342?text=Hello%2C%20I%20have%20an%20inquiry%20regarding%20the%20Academy%20Privacy%20Policy."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center text-stone-600 hover:text-stone-950 transition-colors"
@@ -105,11 +106,11 @@ export default function PrivacyPolicyPage() {
           <div className="mt-4 pt-3 border-t border-stone-200 text-xs text-stone-600 flex flex-wrap gap-x-5 gap-y-1.5 leading-relaxed">
             <span className="flex items-center gap-1.5">
               <MapPin className="h-3 w-3 text-stone-500 shrink-0" />
-              Shop No. 1, Jal Vayu Vihar, Kukatpally, backside of community office building, Hyderabad 500085
+              {academyAddress}. {academyLandmark}
             </span>
             <span className="flex items-center gap-1.5">
               <Phone className="h-3 w-3 text-stone-500 shrink-0" />
-              +91 9063643342 (Divya)
+              +91 9063643342
             </span>
             <span className="flex items-center gap-1.5">
               <Mail className="h-3 w-3 text-stone-500 shrink-0" />
@@ -298,7 +299,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="border border-stone-300 bg-stone-50 p-4 text-xs sm:text-sm text-stone-800 space-y-2">
               <div>
-                <strong>Administrative Officer:</strong> Divya (Radhe Vastraz Academy)
+                <strong>Administration:</strong> Radhe Vastraz Academy
               </div>
               <div>
                 <strong>Admissions Helpline:</strong> +91 9063643342
@@ -307,7 +308,7 @@ export default function PrivacyPolicyPage() {
                 <strong>Official Email:</strong> radhevastraz@gmail.com (Support: raadhelabel@gmail.com)
               </div>
               <div>
-                <strong>Academy Address:</strong> Shop No. 1, Jal Vayu Vihar, Kukatpally, backside of community office building, Hyderabad, Telangana, India (500085)
+                <strong>Academy Address:</strong> {academyAddress}. {academyLandmark}
               </div>
             </div>
           </section>
